@@ -1,5 +1,3 @@
-# youdao_export_fixer
-
 ## 目的
 
 本项目用来解决两个问题：
@@ -10,7 +8,7 @@
 两个脚本：
 
 - `fix_youdao_export_images.py`: 下载 Markdown 中的在线图片到本地并自动替换图片路径为本地路径
-- `convert_note_pdf_to_md.py`: 把 `.note.pdf` 转为 Markdown 文件，且自动提取出 PDF 中图片
+- `convert_note_pdf_to_md.py`: 把 `.note.pdf` 转为 Markdown 文件，并从 PDF 中提取出图片
 
 ## 使用 `fix_youdao_export_images.py`
 
