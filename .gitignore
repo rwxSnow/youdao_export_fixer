@@ -1,0 +1,11 @@
+# AI CODE
+.agents
+.codex
+.cursor
+AGENTS.md
+
+__pycache__
+
+/docs/
+
+cookie.txt
